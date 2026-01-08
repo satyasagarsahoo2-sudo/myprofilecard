@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f7f6; /* Soft light background for professional look */
+    font-family: 'Inter', sans-serif;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 350px;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.img-container {
+    margin-bottom: 20px;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #007bff; /* Professional Blue accent */
+    border-radius: 50%;
+    padding: 5px;
+}
+
+h2 {
+    color: #2d3436;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #636e72;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.info-row i {
+    color: #007bff;
+    width: 16px;
+}
+
+.btn-contact {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: #0056b3;
+}
